@@ -1,0 +1,73 @@
+body {
+background-color: rgb(197, 131, 175);
+font-family:'Arial Narrow Bold', sans-serif;
+display: flexbox;
+justify-content: center;
+margin-top: auto;
+margin-bottom: auto;
+}
+
+h1{
+    color: rgb(87, 69, 189);
+    margin-bottom: 8px;
+    text-align: center;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    background-color: rgb(191, 171, 243);
+    font-weight: 800;
+    font-display: auto;
+}
+
+#um{
+    margin: 50px 50px;
+    text-align: center;
+    color: rgb(96, 37, 111);
+    font-weight: 200;
+    font-size: medium;
+    font-style: italic;
+    font-display: block;
+}
+.emojis {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.emoji {
+    width: 100px;
+    height: 150px;
+    color: bisque;
+    background-color: #945777;
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+ transition: transform 0.3s;
+}
+
+.emoji:hover {
+    background-color: rgb(18, 135, 108);
+     transform: scale(1.1);
+}
+#mood{
+ border-radius: 10px;
+ margin: 50px 50px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#tea {
+margin-top: 40px;
+font-size: 20px;
+font-weight: 700;
+display: flex;
+justify-content: center;
+align-items: center;
+align-content: center;
+color: rgb(189, 153, 69);
+}
